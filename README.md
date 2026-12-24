@@ -33,5 +33,5 @@ It runs on GitHub Actions and nothing else. For the maths behind why you'll lose
 <!-- skyline:start -->
 <img src="assets/skyline.svg" width="100%" alt="A year of contributions 3D printed as an orange skyline, one tower for each active day">
 
-<sub>393 contributions in the past year, printed fresh every morning. Each tower is a day.</sub>
+<sub>395 contributions in the past year, printed fresh every morning. Each tower is a day.</sub>
 <!-- skyline:end -->
