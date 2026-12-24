@@ -13,10 +13,10 @@ I'm Jassnoor, a computer science student at Toronto Metropolitan University. I w
 You and every other visitor share this hand. Press a key, submit the issue it opens, and the table updates in about a minute.
 
 <!-- table:start -->
-<p align="center"><img src="assets/table/live/hand-1.webp" width="100%" alt="Dealer 8, visitors 12. Visitors have 12. Hit or stand?"></p>
-<p align="center"><a href="https://github.com/JassK0/JassK0/issues/new?title=blackjack%3A+hit&body=Just+press+the+green+button.+The+table+updates+in+about+a+minute."><img src="assets/table/hit.png" width="104" alt="Hit"></a><a href="https://github.com/JassK0/JassK0/issues/new?title=blackjack%3A+stand&body=Just+press+the+green+button.+The+table+updates+in+about+a+minute."><img src="assets/table/stand.png" width="104" alt="Stand"></a></p>
+<p align="center"><img src="assets/table/live/hand-2.webp" width="100%" alt="Dealer 8, visitors 22. Bust with 22. The house wins."></p>
+<p align="center"><a href="https://github.com/JassK0/JassK0/issues/new?title=blackjack%3A+deal&body=Just+press+the+green+button.+The+table+updates+in+about+a+minute."><img src="assets/table/deal.png" width="104" alt="Deal"></a></p>
 
-Nobody has played yet, so the first move is yours.
+Visitors have won 0, lost 1 and pushed 0. Last moves: [JassK0](https://github.com/JassK0) (hit).
 <!-- table:end -->
 
 It runs on GitHub Actions and nothing else. For the maths behind why you'll lose, there's [BlackJack Analytics](https://github.com/JassK0/BlackJack-Analytics).
