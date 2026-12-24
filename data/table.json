@@ -1,19 +1,22 @@
 {
- "turn": 2,
+ "turn": 3,
  "you": [
-  "2S",
-  "KH",
-  "JH"
+  "2H",
+  "6C"
  ],
  "dealer": [
-  "8H"
+  "AC"
  ],
- "over": true,
- "line": "Bust with 22. The house wins.",
+ "over": false,
+ "line": "Visitors have 8. Hit or stand?",
  "won": 0,
  "lost": 1,
  "pushed": 0,
  "log": [
+  [
+   "JassK0",
+   "deal"
+  ],
   [
    "JassK0",
    "hit"
