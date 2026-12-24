@@ -1,0 +1,28 @@
+name: Blackjack
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: readme
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'blackjack')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - run: python scripts/play.py
+      - name: Save the table
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md data assets/table/live
+          git diff --cached --quiet || git commit --quiet -m "Blackjack: next move"
+          git push --quiet
+      - run: python scripts/play.py reply

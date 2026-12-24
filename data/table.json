@@ -1,0 +1,16 @@
+{
+ "turn": 1,
+ "you": [
+  "2S",
+  "KH"
+ ],
+ "dealer": [
+  "8H"
+ ],
+ "over": false,
+ "line": "Visitors have 12. Hit or stand?",
+ "won": 0,
+ "lost": 0,
+ "pushed": 0,
+ "log": []
+}
