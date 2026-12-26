@@ -1,7 +1,7 @@
 <!-- light:start -->
-<a href="https://jassk0.github.io/"><img src="assets/light/centro.webp" width="100%" alt="The name jass written in one strand of orange printer filament, with a camera, a 3D printed rabbit, a casino chip and a keycap hanging from it"></a>
+<a href="https://jassk0.github.io/"><img src="assets/light/tree.webp" width="100%" alt="The name jass written in one strand of orange printer filament, with a camera, a 3D printed rabbit, a casino chip and a keycap hanging from it"></a>
 
-<sub>Today it is lit by one of my photos: **Streetlights, pink sky**, 50 mm, ƒ/5.6, 1/80 s. Tomorrow, a different one.</sub>
+<sub>Today it is lit by one of my photos: **The big tree**, 50 mm, ƒ/5.6, 1/80 s. Tomorrow, a different one.</sub>
 <!-- light:end -->
 
 I'm Jassnoor, a computer science student at Toronto Metropolitan University. I write software, take photographs, 3D print things and am slowly learning golf.
@@ -33,5 +33,5 @@ It runs on GitHub Actions and nothing else. For the maths behind why you'll lose
 <!-- skyline:start -->
 <img src="assets/skyline.svg" width="100%" alt="A year of contributions 3D printed as an orange skyline, one tower for each active day">
 
-<sub>395 contributions in the past year, printed fresh every morning. Each tower is a day.</sub>
+<sub>398 contributions in the past year, printed fresh every morning. Each tower is a day.</sub>
 <!-- skyline:end -->
