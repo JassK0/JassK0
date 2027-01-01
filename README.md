@@ -1,7 +1,7 @@
 <!-- light:start -->
-<a href="https://jassk0.github.io/"><img src="assets/light/parasail.webp" width="100%" alt="The name jass written in one strand of orange printer filament, with a camera, a 3D printed rabbit, a casino chip and a keycap hanging from it"></a>
+<a href="https://jassk0.github.io/"><img src="assets/light/eagle.webp" width="100%" alt="The name jass written in one strand of orange printer filament, with a camera, a 3D printed rabbit, a casino chip and a keycap hanging from it"></a>
 
-<sub>Today it is lit by one of my photos: **Parasail**, 50 mm, ƒ/6.3, 1/4000 s. Tomorrow, a different one.</sub>
+<sub>Today it is lit by one of my photos: **Carousel eagle**, 36 mm, ƒ/7.1, 1/160 s. Tomorrow, a different one.</sub>
 <!-- light:end -->
 
 I'm Jassnoor, a computer science student at Toronto Metropolitan University. I write software, take photographs, 3D print things and am slowly learning golf.
